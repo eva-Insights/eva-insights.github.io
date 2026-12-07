@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XAI Eva Insights · Detecção de intrusões explicável e auditável em veículos</title>
+    <meta
+      name="description"
+      content="Arquitetura de detecção de intrusões explicável para redes veiculares CAN e Wi-Fi, com SHAP, explicações em linguagem natural por LLMs e auditoria da fidelidade das explicações. Mestrado de Rodnney C. Machado (PPGES/UNIPAMPA)."
+    />
+    <meta property="og:title" content="XAI Eva Insights" />
+    <meta
+      property="og:description"
+      content="Detectar, explicar e verificar a explicação: detecção de intrusões explicável e auditável para redes veiculares CAN e Wi-Fi."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/pipeline.png" />
+    <meta name="theme-color" content="#0a0f1e" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0f1e'/%3E%3Cpath d='M9 22V10h10M9 16h8M9 22h10' stroke='%2322d3ee' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='22' r='3' fill='%23f59e0b'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/theme-init.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="XAI Eva Insights">
+          <span class="brand-mark" aria-hidden="true">E</span>
+          <span class="brand-text">XAI <strong>Eva</strong> Insights</span>
+        </a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" id="menu-label">Menu</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Principal"></nav>
+        <div class="header-controls">
+          <div class="lang-switch" id="lang-switch" role="group" aria-label="Idioma"></div>
+          <button type="button" class="theme-btn" id="theme-btn" aria-label="Mudar tema">
+            <span class="icon-sun" aria-hidden="true">☀</span>
+            <span class="icon-moon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <noscript>
+        <p class="wrap noscript">
+          Este site precisa de JavaScript para exibir o conteúdo. Repositório:
+          <a href="https://github.com/AI-Horizon-Labs/XAI-Eva-Insights">github.com/AI-Horizon-Labs/XAI-Eva-Insights</a>
+        </p>
+      </noscript>
+      <div id="app"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span id="footer-text">XAI Eva Insights · PPGES/UNIPAMPA · 2026</span>
+        <a id="footer-repo" href="https://github.com/AI-Horizon-Labs/XAI-Eva-Insights" target="_blank" rel="noopener">GitHub</a>
+        <span>
+          <span id="footer-credit">Desenvolvido por</span>
+          <a href="https://ai-horizon-labs.github.io" target="_blank" rel="noopener">AI Horizon Labs</a>
+        </span>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar">×</button>
+      <img id="lightbox-img" src="img/pipeline.png" alt="" width="953" height="1600" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </dialog>
+  </body>
+</html>
