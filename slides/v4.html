@@ -1673,6 +1673,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
 
     const n = 26;
     const inst = new T.InstancedMesh(new T.BoxGeometry(0.36, 0.36, 0.36), MAT.azul, n);
+    inst.frustumCulled = false;
     inst.castShadow = true;
     g.add(inst);
     const rnd = aleatorio(7);
@@ -2094,6 +2095,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     const n = 72;
     const geo = bloco(0.8, 0.08, 1.05, 0.03);
     const inst = new T.InstancedMesh(geo, new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.5 }), n);
+    inst.frustumCulled = false;
     inst.castShadow = true;
     inst.receiveShadow = true;
     g.add(inst);
@@ -2958,6 +2960,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     const RETIDOS = 335;
     const geo = new T.BoxGeometry(0.22, 0.22, 0.22);
     const inst = new T.InstancedMesh(geo, new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.4 }), N);
+    inst.frustumCulled = false;
     inst.castShadow = true;
     g.add(inst);
     const rede = new T.Group();
@@ -3060,6 +3063,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     const N = 220;
     const geo = new T.SphereGeometry(0.16, 12, 8);
     const inst = new T.InstancedMesh(geo, new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35 }), N);
+    inst.frustumCulled = false;
     inst.castShadow = true;
     g.add(inst);
     const rnd = aleatorio(2020);
